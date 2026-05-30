@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Genesis — A History of the Web</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav id="navbar">
+    <a href="#" id="nav-logo"><span>Web</span> Genesis</a>
+    <ul id="nav-links">
+      <li><a href="#main">Home</a></li>
+      <li><a href="#timeline">Timeline</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ============ BACKGROUND VIDEO ============ -->
+  <video autoplay muted loop playsinline class="background-video">
+    <source src="cutteryt.mp4" type="video/mp4" />
+  </video>
+
+  <!-- ============ HERO ============ -->
+  <section id="main">
+    <p id="main-label">Est. 1837 — Present Day</p>
+    <h1 id="main-title"><span>Web</span> Genesis</h1>
+    <p id="main-desc">
+      From Babbage's brass gears to AI-generated interfaces — the complete interactive history of how we built the digital world.
+    </p>
+    <a href="#timeline" id="main-btn">Explore the Timeline ↓</a>
+
+    <div id="stats-row">
+      <div class="stat-box">
+        <span class="stat-number">189</span>
+        <span class="stat-text">Years Covered</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-number">60+</span>
+        <span class="stat-text">Milestones</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-number">20+</span>
+        <span class="stat-text">Pioneers</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TICKER ============ -->
+  <div id="ticker">
+    <div id="ticker-track">
+      <span>The first website is still live at info.cern.ch</span>
+      <span>JavaScript was created in just 10 days</span>
+      <span>Google's first server was built inside a LEGO chassis</span>
+      <span>The first tweet was 'just setting up my twttr'</span>
+      <span>The first .com domain was registered March 15, 1985</span>
+      <span>Ada Lovelace wrote the first algorithm in 1843</span>
+      <span>ChatGPT reached 100M users faster than any product ever</span>
+      <span>Tim Berners-Lee never patented the World Wide Web</span>
+      <span>The '@' in email was chosen as the least-used keyboard key</span>
+      <span>WordPress now powers 43% of all websites on the internet</span>
+      <!-- duplicate for seamless loop -->
+      <span>The first website is still live at info.cern.ch</span>
+      <span>JavaScript was created in just 10 days</span>
+      <span>Google's first server was built inside a LEGO chassis</span>
+      <span>The first tweet was 'just setting up my twttr'</span>
+      <span>The first .com domain was registered March 15, 1985</span>
+      <span>Ada Lovelace wrote the first algorithm in 1843</span>
+      <span>ChatGPT reached 100M users faster than any product ever</span>
+      <span>Tim Berners-Lee never patented the World Wide Web</span>
+      <span>The '@' in email was chosen as the least-used keyboard key</span>
+      <span>WordPress now powers 43% of all websites on the internet</span>
+    </div>
+  </div>
+
+  <!-- ============ TIMELINE ============ -->
+  <section id="timeline">
+
+    <!-- Background glitter orbs -->
+    <div class="tl-orb tl-orb-1"></div>
+    <div class="tl-orb tl-orb-2"></div>
+    <div class="tl-orb tl-orb-3"></div>
+
+    <!-- Timeline intro block -->
+    <div id="timeline-intro">
+      <span id="timeline-intro-label">The Full Story</span>
+      <h2 id="timeline-intro-title">189 Years of the Web</h2>
+      <p id="timeline-intro-desc">
+        From Charles Babbage's mechanical dreams in 1837 to the AI-powered web of today — every click, every protocol, every breakthrough that wired the world together. Hover any card for a quick look. Click to dive deep.
+      </p>
+      <div id="timeline-intro-stats">
+        <span class="tl-stat"><strong>15</strong> Key Events</span>
+        <span class="tl-stat-divider">·</span>
+        <span class="tl-stat"><strong>60+</strong> Milestones</span>
+        <span class="tl-stat-divider">·</span>
+        <span class="tl-stat"><strong>20+</strong> Pioneers</span>
+      </div>
+    </div>
+
+    <p id="timeline-hint">↕ Scroll down · Click any card to explore</p>
+
+    <!--
+      VERTICAL TIMELINE LAYOUT
+      Odd rows = card on LEFT, connector → dot on spine
+      Even rows = dot on spine, connector → card on RIGHT
+      Center spine is a pseudo-element on #timeline-vertical
+      CSS :hover shows .card-preview tooltip — no JS required
+    -->
+    <div id="timeline-vertical">
+
+      <!-- 1 LEFT -->
+      <div class="tv-row tv-left tv-delay-1">
+        <div class="tv-card-wrap">
+          <a href="#modal-analytical-engine" class="tv-card">
+            <span class="tv-year">1837</span>
+            <span class="tv-name">Analytical Engine</span>
+            <span class="tv-era">Precursors</span>
+            <span class="tv-preview">Charles Babbage designs a mechanical general-purpose computer. Ada Lovelace writes the world's first algorithm for it in 1843.</span>
+          </a>
+        </div>
+        <div class="tv-connector"></div>
+        <div class="tv-dot"></div>
+        <div class="tv-spacer"></div>
+      </div>
+
+      <!-- 2 RIGHT -->
+      <div class="tv-row tv-right tv-delay-2">
+        <div class="tv-spacer"></div>
+        <div class="tv-dot"></div>
+        <div class="tv-connector"></div>
+        <div class="tv-card-wrap">
+          <a href="#modal-arpanet" class="tv-card">
+            <span class="tv-year">1969</span>
+            <span class="tv-name">ARPANET</span>
+            <span class="tv-era">Early Internet</span>
+            <span class="tv-preview">The first message on ARPANET is sent from UCLA to Stanford — just "LO" before the system crashed. The internet's first bug report.</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 3 LEFT -->
+      <div class="tv-row tv-left tv-delay-3">
+        <div class="tv-card-wrap">
+          <a href="#modal-berners-lee-proposal" class="tv-card">
+            <span class="tv-year">1989</span>
+            <span class="tv-name">TBL's Proposal</span>
+            <span class="tv-era">Web Born</span>
+            <span class="tv-preview">Tim Berners-Lee submits "Information Management: A Proposal" at CERN. His boss scrawls "Vague but exciting." The World Wide Web is born.</span>
+          </a>
+        </div>
+        <div class="tv-connector"></div>
+        <div class="tv-dot"></div>
+        <div class="tv-spacer"></div>
+      </div>
+
+      <!-- 4 RIGHT -->
+      <div class="tv-row tv-right tv-delay-4">
+        <div class="tv-spacer"></div>
+        <div class="tv-dot"></div>
+        <div class="tv-connector"></div>
+        <div class="tv-card-wrap">
+          <a href="#modal-first-website" class="tv-card">
+            <span class="tv-year">1991</span>
+            <span class="tv-name">First Website</span>
+            <span class="tv-era">Web Born</span>
+            <span class="tv-preview">The first website goes live at info.cern.ch on August 6, 1991. Just text and links. HTML 1.0 had only 18 elements. It's still live today.</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 5 LEFT -->
+      <div class="tv-row tv-left tv-delay-5">
+        <div class="tv-card-wrap">
+          <a href="#modal-mosaic" class="tv-card">
+            <span class="tv-year">1993</span>
+            <span class="tv-name">Mosaic Browser</span>
+            <span class="tv-era">Browser Wars</span>
+            <span class="tv-preview">The first browser to show images alongside text. Web traffic grows 341,634% in a single year. The web becomes a cultural phenomenon.</span>
+          </a>
+        </div>
+        <div class="tv-connector"></div>
+        <div class="tv-dot"></div>
+        <div class="tv-spacer"></div>
+      </div>
+
+      <!-- 6 RIGHT -->
+      <div class="tv-row tv-right tv-delay-6">
+        <div class="tv-spacer"></div>
+        <div class="tv-dot"></div>
+        <div class="tv-connector"></div>
+        <div class="tv-card-wrap">
+          <a href="#modal-javascript" class="tv-card">
+            <span class="tv-year">1995</span>
+            <span class="tv-name">JavaScript Born</span>
+            <span class="tv-era">Language Era</span>
+            <span class="tv-preview">Brendan Eich creates JavaScript in just 10 days at Netscape. Originally called "Mocha," it was renamed for marketing. Amazon also launches this year.</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 7 LEFT -->
+      <div class="tv-row tv-left tv-delay-7">
+        <div class="tv-card-wrap">
+          <a href="#modal-css-flash" class="tv-card">
+            <span class="tv-year">1996</span>
+            <span class="tv-name">CSS 1 &amp; Flash</span>
+            <span class="tv-era">Language Era</span>
+            <span class="tv-preview">CSS Level 1 separates content from presentation. Flash kicks off 15 years of animated web experiences before Steve Jobs killed it on mobile.</span>
+          </a>
+        </div>
+        <div class="tv-connector"></div>
+        <div class="tv-dot"></div>
+        <div class="tv-spacer"></div>
+      </div>
+
+      <!-- 8 RIGHT -->
+      <div class="tv-row tv-right tv-delay-8">
+        <div class="tv-spacer"></div>
+        <div class="tv-dot"></div>
+        <div class="tv-connector"></div>
+        <div class="tv-card-wrap">
+          <a href="#modal-google" class="tv-card">
+            <span class="tv-year">1998</span>
+            <span class="tv-name">Google Founded</span>
+            <span class="tv-era">Dot-Com Boom</span>
+            <span class="tv-preview">Larry Page and Sergey Brin incorporate Google. Their PageRank algorithm revolutionizes search. The first server was housed in a LEGO chassis.</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 9 LEFT -->
+      <div class="tv-row tv-left tv-delay-9">
+        <div class="tv-card-wrap">
+          <a href="#modal-dotcom-crash" class="tv-card">
+            <span class="tv-year">2000</span>
+            <span class="tv-name">Dot-Com Crash</span>
+            <span class="tv-era">Dot-Com</span>
+            <span class="tv-preview">The Nasdaq peaks at 5,132 then loses 78% by 2002. Thousands of companies vanish overnight. The survivors — Amazon, Google, eBay — emerge dominant.</span>
+          </a>
+        </div>
+        <div class="tv-connector"></div>
+        <div class="tv-dot"></div>
+        <div class="tv-spacer"></div>
+      </div>
+
+      <!-- 10 RIGHT -->
+      <div class="tv-row tv-right tv-delay-10">
+        <div class="tv-spacer"></div>
+        <div class="tv-dot"></div>
+        <div class="tv-connector"></div>
+        <div class="tv-card-wrap">
+          <a href="#modal-firefox-facebook" class="tv-card">
+            <span class="tv-year">2004</span>
+            <span class="tv-name">Firefox &amp; Facebook</span>
+            <span class="tv-era">Web 2.0</span>
+            <span class="tv-preview">Firefox breaks IE's stranglehold with 100M downloads. Zuckerberg launches TheFacebook from his dorm room. The social web era begins.</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 11 LEFT -->
+      <div class="tv-row tv-left tv-delay-11">
+        <div class="tv-card-wrap">
+          <a href="#modal-iphone" class="tv-card">
+            <span class="tv-year">2007</span>
+            <span class="tv-name">The iPhone</span>
+            <span class="tv-era">Mobile Web</span>
+            <span class="tv-preview">Steve Jobs unveils the iPhone on January 9, 2007. Suddenly half the world has a full browser in their pocket. Mobile-first becomes the new default.</span>
+          </a>
+        </div>
+        <div class="tv-connector"></div>
+        <div class="tv-dot"></div>
+        <div class="tv-spacer"></div>
+      </div>
+
+      <!-- 12 RIGHT -->
+      <div class="tv-row tv-right tv-delay-12">
+        <div class="tv-spacer"></div>
+        <div class="tv-dot"></div>
+        <div class="tv-connector"></div>
+        <div class="tv-card-wrap">
+          <a href="#modal-responsive-design" class="tv-card">
+            <span class="tv-year">2010</span>
+            <span class="tv-name">Responsive Design</span>
+            <span class="tv-era">Modern Web</span>
+            <span class="tv-preview">Ethan Marcotte coins "Responsive Web Design." CSS3 media queries let one website work on all screen sizes. One codebase. Every device.</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 13 LEFT -->
+      <div class="tv-row tv-left tv-delay-13">
+        <div class="tv-card-wrap">
+          <a href="#modal-reactjs" class="tv-card">
+            <span class="tv-year">2013</span>
+            <span class="tv-name">React.js</span>
+            <span class="tv-era">Framework Era</span>
+            <span class="tv-preview">Jordan Walke releases React.js at Facebook. Its component model and virtual DOM reshape front-end development permanently. Angular, Vue, and React all survive.</span>
+          </a>
+        </div>
+        <div class="tv-connector"></div>
+        <div class="tv-dot"></div>
+        <div class="tv-spacer"></div>
+      </div>
+
+      <!-- 14 RIGHT -->
+      <div class="tv-row tv-right tv-delay-14">
+        <div class="tv-spacer"></div>
+        <div class="tv-dot"></div>
+        <div class="tv-connector"></div>
+        <div class="tv-card-wrap">
+          <a href="#modal-chatgpt" class="tv-card">
+            <span class="tv-year">2022</span>
+            <span class="tv-name">ChatGPT &amp; AI Dev</span>
+            <span class="tv-era">AI Era</span>
+            <span class="tv-preview">OpenAI launches ChatGPT. It reaches 100M users in 2 months — the fastest consumer product ever. AI-assisted coding becomes standard overnight.</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 15 LEFT -->
+      <div class="tv-row tv-left tv-delay-15">
+        <div class="tv-card-wrap">
+          <a href="#modal-now-beyond" class="tv-card">
+            <span class="tv-year">2026</span>
+            <span class="tv-name">Now &amp; Beyond</span>
+            <span class="tv-era">AI Era</span>
+            <span class="tv-preview">We are here. The web is 35 years old and still accelerating. AI is in virtually every web app. The line between writing code and describing it keeps blurring.</span>
+          </a>
+        </div>
+        <div class="tv-connector"></div>
+        <div class="tv-dot tv-dot-last"></div>
+        <div class="tv-spacer"></div>
+      </div>
+
+    </div><!-- end #timeline-vertical -->
+
+  </section>
+
+
+  <!-- ============================================================
+       MODALS — CSS :target only. No JavaScript required.
+       Each card links to href="#modal-YYYY"
+       CSS rule  .modal:target { display: flex; }  shows it.
+       The close button links to href="#" which clears the hash.
+  ============================================================ -->
+
+  <!-- MODAL 1 — 1837 -->
+  <div class="modal" id="modal-analytical-engine">
+    <div class="modal-box">
+      <div class="modal-topbar"></div>
+      <a href="#" class="close-btn">✕</a>
+      <div class="modal-content">
+        <div class="modal-top">
+          <div class="modal-img">
+            <img src="Babbages_Analytical_Engine.jpg" alt="Charles Babbage's Analytical Engine" />
+          </div>
+          <div class="modal-text">
+            <p class="modal-era">1837 · Precursors</p>
+            <h2 class="modal-title">The Analytical Engine</h2>
+            <p class="modal-desc">Charles Babbage designs the Analytical Engine — a mechanical general-purpose computer. Ada Lovelace writes what is considered the world's first algorithm for it in 1843, including the first concept of a loop in computing.</p>
+          </div>
+        </div>
+        <p class="section-head">Key Milestones</p>
+        <ul class="milestones">
+          <li>Charles Babbage conceives the Analytical Engine (1837)</li>
+          <li>Ada Lovelace publishes the world's first algorithm (1843)</li>
+          <li>Punch card input borrowed from Jacquard looms</li>
+          <li>Lovelace predicts the machine could compose music — 115 years early</li>
+        </ul>
+        <p class="section-head">Pioneers</p>
+        <div>
+          <span class="chip"><img src="charles.jpg" alt="Charles Babbage" /><strong>Charles Babbage</strong> — Inventor</span>
+          <span class="chip"><img src="adalove.jpg" alt="Ada Lovelace" /><strong>Ada Lovelace</strong> — First Programmer</span>
+        </div>
+        <p class="section-head">Fun Fact</p>
+        <div class="funfact">
+          <span class="funfact-label">💡 Fun Fact</span>
+          Ada Lovelace predicted that the machine could compose music — in 1843. She was right by about 115 years.
+        </div>
+        <p class="section-head">Explore Further</p>
+        <a class="link-item" href="https://collection.sciencemuseumgroup.org.uk/objects/co526657" target="_blank" rel="noopener">🏛️ Science Museum: Babbage's Engine ↗</a>
+        <div class="modal-nav">
+          <a href="#" class="nav-prev" style="opacity:0.3;pointer-events:none;">← First</a>
+          <span class="nav-count">1 / 15</span>
+          <a href="#modal-arpanet" class="nav-next">1969 →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2 — 1969 -->
+  <div class="modal" id="modal-arpanet">
+    <div class="modal-box">
+      <div class="modal-topbar"></div>
+      <a href="#" class="close-btn">✕</a>
+      <div class="modal-content">
+        <div class="modal-top">
+          <div class="modal-img"><img src="arpanet.jpg" alt="ARPANET network map" /></div>
+          <div class="modal-text">
+            <p class="modal-era">1969 · Early Internet</p>
+            <h2 class="modal-title">ARPANET</h2>
+            <p class="modal-desc">On October 29, 1969, "LO" is sent from UCLA to Stanford — the first message on ARPANET. The system crashed after two letters. The intended word was "LOGIN". The internet's first message was also its first bug report.</p>
+          </div>
+        </div>
+        <p class="section-head">Key Milestones</p>
+        <ul class="milestones">
+          <li>First ARPANET node at UCLA goes online (September 1969)</li>
+          <li>First message sent — "LO" then crash (October 29, 1969)</li>
+          <li>Ray Tomlinson invents email (1971)</li>
+          <li>TCP/IP protocol designed by Vint Cerf &amp; Bob Kahn (1974)</li>
+        </ul>
+        <p class="section-head">Fun Fact</p>
+        <div class="funfact">
+          <span class="funfact-label">💡 Fun Fact</span>
+          The '@' in email was chosen because it was "the least-used key on the keyboard" and would never appear in anyone's name.
+        </div>
+        <div class="modal-nav">
+          <a href="#modal-analytical-engine" class="nav-prev">← 1837</a>
+          <span class="nav-count">2 / 15</span>
+          <a href="#modal-berners-lee-proposal" class="nav-next">1989 →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 3 — 1989 -->
+  <div class="modal" id="modal-berners-lee-proposal">
+    <div class="modal-box">
+      <div class="modal-topbar"></div>
+      <a href="#" class="close-btn">✕</a>
+      <div class="modal-content">
+        <div class="modal-top">
+          <div class="modal-img"><img src="timber.jpg" alt="Tim Berners-Lee" /></div>
+          <div class="modal-text">
+            <p class="modal-era">1989 · Web Born</p>
+            <h2 class="modal-title">Berners-Lee's Proposal</h2>
+            <p class="modal-desc">CERN physicist Tim Berners-Lee submits "Information Management: A Proposal." His boss scrawls "Vague but exciting" on the cover. This document describes the World Wide Web — the hypertext system that would connect the entire planet.</p>
+          </div>
+        </div>
+        <p class="section-head">Key Milestones</p>
+        <ul class="milestones">
+          <li>TBL submits "Information Management: A Proposal" (March 1989)</li>
+          <li>Berners-Lee develops HTML, HTTP, and the URL concept</li>
+          <li>Robert Cailliau co-develops the project at CERN</li>
+          <li>NeXT computer used as the first web server</li>
+        </ul>
+        <p class="section-head">Fun Fact</p>
+        <div class="funfact">
+          <span class="funfact-label">💡 Fun Fact</span>
+          Berners-Lee never patented the web or charged a penny — he gave it to the world for free.
+        </div>
+        <p class="section-head">Explore Further</p>
+        <a class="link-item" href="https://www.w3.org/History/1989/proposal.html" target="_blank" rel="noopener">📄 The Original 1989 Proposal (CERN) ↗</a>
+        <div class="modal-nav">
+          <a href="#modal-arpanet" class="nav-prev">← 1969</a>
+          <span class="nav-count">3 / 15</span>
+          <a href="#modal-first-website" class="nav-next">1991 →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 4 — 1991 -->
+  <div class="modal" id="modal-first-website">
+    <div class="modal-box">
+      <div class="modal-topbar"></div>
+      <a href="#" class="close-btn">✕</a>
+      <div class="modal-content">
+        <div class="modal-top">
+          <div class="modal-img"><img src="firstweb.jpg" alt="The first website at CERN" /></div>
+          <div class="modal-text">
+            <p class="modal-era">1991 · Web Born</p>
+            <h2 class="modal-title">The First Website</h2>
+            <p class="modal-desc">On August 6, 1991, the first website goes live at info.cern.ch. Just text and links — no images. HTML 1.0 had only 18 elements. CERN has since restored the original for everyone to visit.</p>
+          </div>
+        </div>
+        <p class="section-head">Key Milestones</p>
+        <ul class="milestones">
+          <li>First website goes live: info.cern.ch (August 6, 1991)</li>
+          <li>HTML 1.0 — just 18 elements, no inline images yet</li>
+          <li>WorldWideWeb browser — first ever web browser</li>
+          <li>The server had a "DO NOT POWER OFF" sticker on it</li>
+        </ul>
+        <p class="section-head">Fun Fact</p>
+        <div class="funfact">
+          <span class="funfact-label">💡 Fun Fact</span>
+          The first web server had a "DO NOT POWER OFF" sticker on it. You can still visit info.cern.ch today.
+        </div>
+        <p class="section-head">Explore Further</p>
+        <a class="link-item" href="http://info.cern.ch/hypertext/WWW/TheProject.html" target="_blank" rel="noopener">🌐 The First Website — LIVE at info.cern.ch ↗</a>
+        <div class="modal-nav">
+          <a href="#modal-berners-lee-proposal" class="nav-prev">← 1989</a>
+          <span class="nav-count">4 / 15</span>
+          <a href="#modal-mosaic" class="nav-next">1993 →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 5 — 1993 -->
+  <div class="modal" id="modal-mosaic">
+    <div class="modal-box">
+      <div class="modal-topbar"></div>
+      <a href="#" class="close-btn">✕</a>
+      <div class="modal-content">
+        <div class="modal-top">
+          <div class="modal-img"><img src="mosaic.jpg" alt="Mosaic Browser" /></div>
+          <div class="modal-text">
+            <p class="modal-era">1993 · Browser Wars</p>
+            <h2 class="modal-title">Mosaic Browser</h2>
+            <p class="modal-desc">NCSA Mosaic is the first browser to display images inline with text. Suddenly the web has pictures. Web traffic grows an astonishing 341,634% in a single year, going from a curiosity to a cultural phenomenon.</p>
+          </div>
+        </div>
+        <p class="section-head">Key Milestones</p>
+        <ul class="milestones">
+          <li>NCSA Mosaic 1.0 — first graphical browser (January 1993)</li>
+          <li>Web traffic grows 341,634% in 1993</li>
+          <li>Netscape Navigator launches (1994)</li>
+          <li>W3C founded by Tim Berners-Lee (October 1994)</li>
+        </ul>
+        <p class="section-head">Fun Fact</p>
+        <div class="funfact">
+          <span class="funfact-label">💡 Fun Fact</span>
+          The &lt;img&gt; tag was controversial — many thought putting images in documents was a bad idea. They lost that argument completely.
+        </div>
+        <div class="modal-nav">
+          <a href="#modal-first-website" class="nav-prev">← 1991</a>
+          <span class="nav-count">5 / 15</span>
+          <a href="#modal-javascript" class="nav-next">1995 →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 6 — 1995 -->
+  <div class="modal" id="modal-javascript">
+    <div class="modal-box">
+      <div class="modal-topbar"></div>
+      <a href="#" class="close-btn">✕</a>
+      <div class="modal-content">
+        <div class="modal-top">
+          <div class="modal-img"><img src="javascript.jpg" alt="JavaScript" /></div>
+          <div class="modal-text">
+            <p class="modal-era">1995 · Language Era</p>
+            <h2 class="modal-title">JavaScript is Born</h2>
+            <p class="modal-desc">Brendan Eich creates JavaScript in just 10 days at Netscape. Originally called "Mocha," then "LiveScript," it was renamed JavaScript as a marketing move to ride Java's popularity. Amazon.com also launches this year.</p>
+          </div>
+        </div>
+        <p class="section-head">Key Milestones</p>
+        <ul class="milestones">
+          <li>JavaScript created by Brendan Eich in 10 days (May 1995)</li>
+          <li>Originally called "Mocha", then "LiveScript", then "JavaScript"</li>
+          <li>PHP 1.0 released by Rasmus Lerdorf (1995)</li>
+          <li>Amazon.com launches (July 1995)</li>
+        </ul>
+        <p class="section-head">Fun Fact</p>
+        <div class="funfact">
+          <span class="funfact-label">💡 Fun Fact</span>
+          JavaScript was named after Java purely for marketing reasons. The two languages have almost nothing in common.
+        </div>
+        <div class="modal-nav">
+          <a href="#modal-mosaic" class="nav-prev">← 1993</a>
+          <span class="nav-count">6 / 15</span>
+          <a href="#modal-css-flash" class="nav-next">1996 →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 7 — 1996 -->
+  <div class="modal" id="modal-css-flash">
+    <div class="modal-box">
+      <div class="modal-topbar"></div>
+      <a href="#" class="close-btn">✕</a>
+      <div class="modal-content">
+        <div class="modal-top">
+          <div class="modal-img"><img src="CSS_1___Flash.jpg" alt="CSS 1 and Flash era" /></div>
+          <div class="modal-text">
+            <p class="modal-era">1996 · Language Era</p>
+            <h2 class="modal-title">CSS 1 &amp; Flash</h2>
+            <p class="modal-desc">CSS Level 1 becomes a W3C recommendation — finally separating content from presentation. Flash kicks off an era of animated, interactive web experiences that lasted 15 years before Steve Jobs killed it on mobile.</p>
+          </div>
+        </div>
+        <p class="section-head">Key Milestones</p>
+        <ul class="milestones">
+          <li>CSS 1 becomes W3C Recommendation (December 1996)</li>
+          <li>Macromedia acquires FutureSplash, renames it Flash</li>
+          <li>JavaScript standardized as ECMAScript (1997)</li>
+          <li>The &lt;blink&gt; and &lt;marquee&gt; tags are born (and later die)</li>
+        </ul>
+        <p class="section-head">Fun Fact</p>
+        <div class="funfact">
+          <span class="funfact-label">💡 Fun Fact</span>
+          The "blink" and "marquee" HTML tags were born this era. Both are now deprecated. The web collectively apologizes.
+        </div>
+        <div class="modal-nav">
+          <a href="#modal-javascript" class="nav-prev">← 1995</a>
+          <span class="nav-count">7 / 15</span>
+          <a href="#modal-google" class="nav-next">1998 →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 8 — 1998 -->
+  <div class="modal" id="modal-google">
+    <div class="modal-box">
+      <div class="modal-topbar"></div>
+      <a href="#" class="close-btn">✕</a>
+      <div class="modal-content">
+        <div class="modal-top">
+          <div class="modal-img"><img src="Google_Founded.jpg" alt="Google Founded 1998" /></div>
+          <div class="modal-text">
+            <p class="modal-era">1998 · Dot-Com Boom</p>
+            <h2 class="modal-title">Google Founded</h2>
+            <p class="modal-desc">Larry Page and Sergey Brin incorporate Google in September 1998. Their PageRank algorithm — ranking pages by how many others link to them — revolutionizes search and lays the foundation for the modern web economy.</p>
+          </div>
+        </div>
+        <p class="section-head">Key Milestones</p>
+        <ul class="milestones">
+          <li>Google Inc. incorporated (September 4, 1998)</li>
+          <li>PageRank algorithm — rank pages by incoming links</li>
+          <li>PayPal founded (December 1998)</li>
+          <li>First Google server housed in a LEGO chassis</li>
+        </ul>
+        <p class="section-head">Fun Fact</p>
+        <div class="funfact">
+          <span class="funfact-label">💡 Fun Fact</span>
+          Google's very first server was stored inside a chassis made of LEGO bricks — to make it easy to add more hard drives.
+        </div>
+        <div class="modal-nav">
+          <a href="#modal-css-flash" class="nav-prev">← 1996</a>
+          <span class="nav-count">8 / 15</span>
+          <a href="#modal-dotcom-crash" class="nav-next">2000 →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 9 — 2000 -->
+  <div class="modal" id="modal-dotcom-crash">
+    <div class="modal-box">
+      <div class="modal-topbar"></div>
+      <a href="#" class="close-btn">✕</a>
+      <div class="modal-content">
+        <div class="modal-top">
+          <div class="modal-img"><img src="The_Dot-Com_Crash.jpg" alt="Dot-com crash chart" /></div>
+          <div class="modal-text">
+            <p class="modal-era">2000 · Dot-Com</p>
+            <h2 class="modal-title">The Dot-Com Crash</h2>
+            <p class="modal-desc">The Nasdaq peaks at 5,132 in March 2000 then loses 78% of its value by 2002. Thousands of companies evaporate overnight. The survivors — Amazon, Google, eBay — emerge stronger, leaner, and dominant.</p>
+          </div>
+        </div>
+        <p class="section-head">Key Milestones</p>
+        <ul class="milestones">
+          <li>Nasdaq peaks at 5,132 (March 10, 2000)</li>
+          <li>Nasdaq loses 78% of its value by 2002</li>
+          <li>Pets.com shuts down just 9 months after its IPO</li>
+          <li>Wikipedia launches (January 15, 2001)</li>
+        </ul>
+        <p class="section-head">Fun Fact</p>
+        <div class="funfact">
+          <span class="funfact-label">💡 Fun Fact</span>
+          Pets.com spent $1.2M on a Super Bowl ad in January 2000, then shut down in November the same year.
+        </div>
+        <div class="modal-nav">
+          <a href="#modal-google" class="nav-prev">← 1998</a>
+          <span class="nav-count">9 / 15</span>
+          <a href="#modal-firefox-facebook" class="nav-next">2004 →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 10 — 2004 -->
+  <div class="modal" id="modal-firefox-facebook">
+    <div class="modal-box">
+      <div class="modal-topbar"></div>
+      <a href="#" class="close-btn">✕</a>
+      <div class="modal-content">
+        <div class="modal-top">
+          <div class="modal-img"><img src="Firefox___Facebook.jpg" alt="Firefox and Facebook 2004" /></div>
+          <div class="modal-text">
+            <p class="modal-era">2004 · Web 2.0</p>
+            <h2 class="modal-title">Firefox &amp; Facebook</h2>
+            <p class="modal-desc">Firefox 1.0 downloads 100 million times in its first year, breaking Internet Explorer's stranglehold. Mark Zuckerberg launches "TheFacebook" from his Harvard dorm room. The social web era begins.</p>
+          </div>
+        </div>
+        <p class="section-head">Key Milestones</p>
+        <ul class="milestones">
+          <li>Mozilla Firefox 1.0 released (November 9, 2004)</li>
+          <li>Facebook launches (February 4, 2004)</li>
+          <li>Gmail launches with 1GB storage (April 1, 2004)</li>
+          <li>YouTube launches (February 2005)</li>
+        </ul>
+        <p class="section-head">Fun Fact</p>
+        <div class="funfact">
+          <span class="funfact-label">💡 Fun Fact</span>
+          Gmail launched on April 1 with 1GB of storage. Most people genuinely thought it was an April Fool's joke. It wasn't.
+        </div>
+        <div class="modal-nav">
+          <a href="#modal-dotcom-crash" class="nav-prev">← 2000</a>
+          <span class="nav-count">10 / 15</span>
+          <a href="#modal-iphone" class="nav-next">2007 →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 11 — 2007 -->
+  <div class="modal" id="modal-iphone">
+    <div class="modal-box">
+      <div class="modal-topbar"></div>
+      <a href="#" class="close-btn">✕</a>
+      <div class="modal-content">
+        <div class="modal-top">
+          <div class="modal-img"><img src="iphone.jpg" alt="iPhone 2007" /></div>
+          <div class="modal-text">
+            <p class="modal-era">2007 · Mobile Web</p>
+            <h2 class="modal-title">The iPhone</h2>
+            <p class="modal-desc">On January 9, 2007, Steve Jobs unveils the iPhone. Suddenly half the world has a full browser in their pocket. Developers scramble to build for touch screens. Mobile-first becomes the new default.</p>
+          </div>
+        </div>
+        <p class="section-head">Key Milestones</p>
+        <ul class="milestones">
+          <li>Apple iPhone announced (January 9, 2007)</li>
+          <li>App Store launches (July 2008)</li>
+          <li>Android OS launches (September 2008)</li>
+          <li>GitHub founded (April 2008)</li>
+        </ul>
+        <p class="section-head">Fun Fact</p>
+        <div class="funfact">
+          <span class="funfact-label">💡 Fun Fact</span>
+          Jobs described the iPhone as "an iPod, a phone, and an internet communicator" — pausing for applause each time before revealing they were all one device.
+        </div>
+        <div class="modal-nav">
+          <a href="#modal-firefox-facebook" class="nav-prev">← 2004</a>
+          <span class="nav-count">11 / 15</span>
+          <a href="#modal-responsive-design" class="nav-next">2010 →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 12 — 2010 -->
+  <div class="modal" id="modal-responsive-design">
+    <div class="modal-box">
+      <div class="modal-topbar"></div>
+      <a href="#" class="close-btn">✕</a>
+      <div class="modal-content">
+        <div class="modal-top">
+          <div class="modal-img"><img src="Responsive_Design.jpg" alt="Responsive Web Design" /></div>
+          <div class="modal-text">
+            <p class="modal-era">2010 · Modern Web</p>
+            <h2 class="modal-title">Responsive Design</h2>
+            <p class="modal-desc">Ethan Marcotte publishes "Responsive Web Design" in May 2010, coining the term. CSS3 media queries let one website work on all screen sizes. One codebase. Every device. A paradigm shift for how the web is built.</p>
+          </div>
+        </div>
+        <p class="section-head">Key Milestones</p>
+        <ul class="milestones">
+          <li>Ethan Marcotte publishes "Responsive Web Design" (May 2010)</li>
+          <li>Node.js (2009) — JavaScript now runs on servers</li>
+          <li>Bootstrap released by Twitter (2011)</li>
+          <li>Steve Jobs's "Thoughts on Flash" effectively kills Flash on mobile</li>
+        </ul>
+        <p class="section-head">Fun Fact</p>
+        <div class="funfact">
+          <span class="funfact-label">💡 Fun Fact</span>
+          Steve Jobs's "Thoughts on Flash" letter effectively killed Flash on mobile. Still readable online today.
+        </div>
+        <div class="modal-nav">
+          <a href="#modal-iphone" class="nav-prev">← 2007</a>
+          <span class="nav-count">12 / 15</span>
+          <a href="#modal-reactjs" class="nav-next">2013 →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 13 — 2013 -->
+  <div class="modal" id="modal-reactjs">
+    <div class="modal-box">
+      <div class="modal-topbar"></div>
+      <a href="#" class="close-btn">✕</a>
+      <div class="modal-content">
+        <div class="modal-top">
+          <div class="modal-img"><img src="React.jpg" alt="React.js" /></div>
+          <div class="modal-text">
+            <p class="modal-era">2013 · Framework Era</p>
+            <h2 class="modal-title">React.js</h2>
+            <p class="modal-desc">Jordan Walke releases React.js at Facebook (May 2013). Its component model and virtual DOM reshape front-end development permanently. Angular, Vue, and React battle for dominance — all three survive and thrive.</p>
+          </div>
+        </div>
+        <p class="section-head">Key Milestones</p>
+        <ul class="milestones">
+          <li>React.js open-sourced by Facebook (May 2013)</li>
+          <li>Vue.js released by Evan You (2014)</li>
+          <li>ECMAScript 2015 (ES6) — JavaScript matures (2015)</li>
+          <li>React used internally at Facebook for 2 years before open-sourcing</li>
+        </ul>
+        <p class="section-head">Fun Fact</p>
+        <div class="funfact">
+          <span class="funfact-label">💡 Fun Fact</span>
+          React was used internally at Facebook for 2 full years before being open-sourced. The world waited.
+        </div>
+        <div class="modal-nav">
+          <a href="#modal-responsive-design" class="nav-prev">← 2010</a>
+          <span class="nav-count">13 / 15</span>
+          <a href="#modal-chatgpt" class="nav-next">2022 →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 14 — 2022 -->
+  <div class="modal" id="modal-chatgpt">
+    <div class="modal-box">
+      <div class="modal-topbar"></div>
+      <a href="#" class="close-btn">✕</a>
+      <div class="modal-content">
+        <div class="modal-top">
+          <div class="modal-img"><img src="ChatGPT___AI_Dev.jpg" alt="ChatGPT 2022" /></div>
+          <div class="modal-text">
+            <p class="modal-era">2022 · AI Era</p>
+            <h2 class="modal-title">ChatGPT &amp; AI Dev</h2>
+            <p class="modal-desc">OpenAI launches ChatGPT on November 30, 2022. It reaches 100 million users in 2 months — the fastest consumer product adoption in history. AI-assisted coding becomes standard practice overnight.</p>
+          </div>
+        </div>
+        <p class="section-head">Key Milestones</p>
+        <ul class="milestones">
+          <li>ChatGPT launches — 100M users in 2 months (November 2022)</li>
+          <li>GitHub Copilot goes generally available (June 2022)</li>
+          <li>GPT-4, Claude, Gemini all launch (2023)</li>
+          <li>AI-generated code becomes standard in developer workflows</li>
+        </ul>
+        <p class="section-head">Fun Fact</p>
+        <div class="funfact">
+          <span class="funfact-label">💡 Fun Fact</span>
+          ChatGPT hit 1 million users in 5 days. Instagram took 2.5 months. Netflix took 3.5 years.
+        </div>
+        <div class="modal-nav">
+          <a href="#modal-reactjs" class="nav-prev">← 2013</a>
+          <span class="nav-count">14 / 15</span>
+          <a href="#modal-now-beyond" class="nav-next">2026 →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 15 — 2026 -->
+  <div class="modal" id="modal-now-beyond">
+    <div class="modal-box">
+      <div class="modal-topbar"></div>
+      <a href="#" class="close-btn">✕</a>
+      <div class="modal-content">
+        <div class="modal-top">
+          <div class="modal-img"><img src="Now___Beyond.jpg" alt="Future of the web" /></div>
+          <div class="modal-text">
+            <p class="modal-era">2026 · AI Era</p>
+            <h2 class="modal-title">Now &amp; Beyond</h2>
+            <p class="modal-desc">We are here. The web is 35 years old and still accelerating. AI is embedded in virtually every web application. The line between writing code and describing what you want continues to blur.</p>
+          </div>
+        </div>
+        <p class="section-head">Key Milestones</p>
+        <ul class="milestones">
+          <li>Multimodal AI embedded in virtually every web application</li>
+          <li>WebAssembly becomes a universal runtime beyond browsers</li>
+          <li>AI agents browse, code, and deploy autonomously</li>
+          <li>You are here — shaping what comes next</li>
+        </ul>
+        <p class="section-head">Fun Fact</p>
+        <div class="funfact">
+          <span class="funfact-label">💡 Fun Fact</span>
+          The web has gone from a single page on a NeXT workstation at CERN to over 1.1 billion websites today.
+        </div>
+        <div class="modal-nav">
+          <a href="#modal-chatgpt" class="nav-prev">← 2022</a>
+          <span class="nav-count">15 / 15</span>
+          <a href="#" class="nav-next" style="opacity:0.3;pointer-events:none;">Last →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer id="footer">
+    <p id="footer-title"><span>Web</span> Genesis</p>
+    <p>An interactive history of the web · Built with HTML &amp; CSS</p>
+    <p>
+      <a href="http://info.cern.ch" target="_blank" rel="noopener">The First Website</a> ·
+      <a href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN Web Docs</a> ·
+      <a href="https://www.w3.org/History.html" target="_blank" rel="noopener">W3C History</a>
+    </p>
+    <div id="footer-badge">Est. 1837 — Present Day</div>
+  </footer>
+
+  <!-- NO JAVASCRIPT — all interactivity via CSS :target and CSS animations -->
+
+</body>
+</html>
